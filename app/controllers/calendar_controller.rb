@@ -6,22 +6,22 @@ class CalendarController < ApplicationController
     @tasks = Task.where.not(due_date: nil)
 
     if params[:priority].present?
-      priorities = params[:priority].split(',')
+      priorities = params[:priority].split(",")
       @tasks = @tasks.by_priority(priorities)
     end
 
     if params[:category].present?
-      category_ids = params[:category].split(',')
+      category_ids = params[:category].split(",")
       @tasks = @tasks.by_category(category_ids)
     end
 
     if params[:status].present?
-      statuses = params[:status].split(',')
-      if statuses.include?('active') && statuses.include?('completed')
+      statuses = params[:status].split(",")
+      if statuses.include?("active") && statuses.include?("completed")
         # Both selected = all tasks (no filter)
-      elsif statuses.include?('active')
+      elsif statuses.include?("active")
         @tasks = @tasks.active
-      elsif statuses.include?('completed')
+      elsif statuses.include?("completed")
         @tasks = @tasks.completed_tasks
       end
     end

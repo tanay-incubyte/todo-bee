@@ -44,7 +44,7 @@ class TaskTest < ActiveSupport::TestCase
   test "tasks are ordered by creation date newest first" do
     task_a = Task.create!(title: "Task A")
     task_b = Task.create!(title: "Task B")
-    assert_equal [task_b, task_a], Task.newest_first.to_a
+    assert_equal [ task_b, task_a ], Task.newest_first.to_a
   end
 
   test "task is valid with priority high" do
