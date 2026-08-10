@@ -43,3 +43,7 @@
 # Bootsnap cache
 tmp/cache/
 
+# Local-only bridge to the private notes repo (symlink -> ../../todo-private).
+# Never committed; exists only on local machines for convenience.
+/docs/private
+

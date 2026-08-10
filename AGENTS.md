@@ -17,6 +17,15 @@ Short pointer so an AI session loads project context automatically. Start here.
 - Never commit secrets. This repo is **public**; keep personal/private docs in the
   separate private repo, not here.
 
+## Private notes (local only)
+- Personal/private material lives in a separate **private** repo:
+  [todo-private](https://github.com/tanay-incubyte/todo-private) (link 404s without access).
+- Locally it is bridged at `docs/private` — a **gitignored symlink** to
+  `../../todo-private`. Read it there when working locally; it is never committed
+  or exposed publicly.
+- To set up the bridge on a new machine: clone `todo-private` next to this repo,
+  then `ln -s ../../todo-private docs/private`.
+
 ## Bee workflow
 Bee state lives at `docs/specs/.bee-state.md` (canonical path). Specs/plans live
 under `docs/specs/completed/` and `docs/specs/in-progress/`.
