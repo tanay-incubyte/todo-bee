@@ -21,7 +21,8 @@ docs/
 
 ## Indexes
 
-- [specs/README.md](specs/README.md) — authoritative work status (shipped + in progress).
+- [specs/README.md](specs/README.md) — how feature work is organized (live status
+  lives in `specs/.bee-state.md`).
 - [rules/README.md](rules/README.md) — index of the rules that govern the project.
 
 Keep these indexes updated in the same commit that moves or adds a document.

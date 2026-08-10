@@ -6,16 +6,12 @@ Short pointer so an AI session loads project context automatically. Start here.
 - **Docs index:** [docs/README.md](docs/README.md) — how documentation is organized.
 - **Rules:** [docs/rules/](docs/rules/) — how we build (start at `conventions.md`).
 - **Goals:** [docs/goals/discovery.md](docs/goals/discovery.md) — vision, success criteria, milestones.
-- **Work status:** [docs/specs/README.md](docs/specs/README.md) — what's shipped and what's next.
+- **Work status:** [docs/specs/.bee-state.md](docs/specs/.bee-state.md) — current phase/slice status ([specs/README.md](docs/specs/README.md) explains the layout).
 
-## Working agreements (summary — see docs/rules/conventions.md for detail)
-- Rails 8 + Hotwire + Tailwind + PostgreSQL, standard MVC.
-- Tests: RSpec + factory_bot + shoulda-matchers, TDD. Keep the `test` suite green.
-- `main` is protected: PRs only, 1 approval required, `test` check must pass, no
-  self-approval or direct pushes.
-- Dependencies are managed manually (`bundle update` / `bundle audit`) — no Dependabot.
-- Never commit secrets. This repo is **public**; keep personal/private docs in the
-  separate private repo, not here.
+## Working agreements
+See [docs/rules/conventions.md](docs/rules/conventions.md) — the single source of
+truth for stack, testing/TDD, git & branch protection, dependency management, and
+security. (This repo is **public**; keep personal/private docs in the private repo below.)
 
 ## Private notes (local only)
 - Personal/private material lives in a separate **private** repo:
