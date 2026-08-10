@@ -19,12 +19,22 @@ docs/
       phase-3-calendar-view/
 ```
 
+## Indexes
+
+- [specs/README.md](specs/README.md) — authoritative work status (shipped + in progress).
+- [rules/README.md](rules/README.md) — index of the rules that govern the project.
+
+Keep these indexes updated in the same commit that moves or adds a document.
+
 ## Conventions
 
 - Each phase folder under `specs/completed/` (or `specs/in-progress/`) contains:
   - `spec.md` — the phase/feature spec.
   - `slice-*-tdd-plan.md` or `tdd-plan.md` — the TDD plan(s) for that work.
-- When a phase ships, move its folder from `specs/in-progress/` to `specs/completed/`.
+  - `outcome.md` (completed only) — what actually shipped and anything that
+    diverged from the plan.
+- When a phase ships, move its folder from `specs/in-progress/` to
+  `specs/completed/` and add its `outcome.md` in the same commit.
 - `goals/` describes intent and direction; `rules/` describes how we work.
 
 ## Note for the Bee workflow
